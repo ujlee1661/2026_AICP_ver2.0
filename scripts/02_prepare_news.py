@@ -17,7 +17,7 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=None, help="Fix daily news sampling for reproducible runs.")
     args = parser.parse_args()
     processed_count, selected_count = prepare_news(
-        config.SAMSUNG_NEWS_RAW_PKL,
+        config.HANWHA_SOLUTIONS_NEWS_RAW_PKL,
         config.PROCESSED_NEWS_CSV,
         config.DAILY_NEWS_SELECTION_CSV,
         daily_seed=args.seed,

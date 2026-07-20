@@ -162,7 +162,7 @@ def generate_persona_prompt(agent: dict) -> str:
     }
     depth_line = depth_desc.get(int(agent["news_depth"]), depth_desc[1])
     return (
-        "당신은 한국의 삼성전자 개인투자자입니다.\n"
+        "당신은 한국의 한화솔루션 개인투자자입니다.\n"
         f"성별은 {gender_ko}, 나이는 {agent['age']}세, 거주 지역은 {agent['location']}입니다.\n"
         f"투자자 유형은 {user_type_desc.get(agent['user_type'], agent['user_type'])}이며, "
         f"주요 투자 전략은 {strategy_desc[agent['strategy']]}\n"
@@ -171,7 +171,7 @@ def generate_persona_prompt(agent: dict) -> str:
         f"성과 경험 측면에서는 {return_desc[agent['bh_total_return_category']]}.\n"
         f"분산투자 측면에서는 {underdiv_desc[agent['bh_underdiversification_category']]}.\n"
         f"{depth_line}\n"
-        "이번 실험에서는 삼성전자 단일 자산만 거래하며, "
+        "이번 실험에서는 한화솔루션 단일 자산만 거래하며, "
         f"초기에는 주식 없이 현금 {agent['ini_cash']:,}원만 보유한 상태로 시장에 진입합니다."
     )
 

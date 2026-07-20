@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-삼성전자(005930.KS) 주가 데이터 + 기술적 지표 + 매크로 데이터 수집.
+한화솔루션(009830.KS) 주가 데이터 + 기술적 지표 + 매크로 데이터 수집.
 출력:
-  data/stock_data.csv   — 삼성전자 OHLCV + 기술적 지표 (FundamentalAgent 직접 사용)
+  data/stock_data.csv   — 한화솔루션 OHLCV + 기술적 지표 (FundamentalAgent 직접 사용)
   data/macro_data.csv   — KOSPI 지수 + USD/KRW 환율 (참고용)
 """
 from __future__ import annotations
@@ -24,7 +24,7 @@ import yfinance as yf
 WARMUP_START = "2024-07-01"   # 지표 계산용 과거 데이터 시작 (CSV에는 포함 안 됨)
 START_DATE = "2025-01-01"    # CSV에 저장할 실제 시작일
 END_DATE = str(date.today())
-SAMSUNG_TICKER = "005930.KS"
+STOCK_TICKER = "009830.KS"
 KOSPI_TICKER = "^KS11"
 USDKRW_TICKER = "USDKRW=X"
 
@@ -75,9 +75,9 @@ def calc_volatility(close: pd.Series, window: int = 20) -> pd.Series:
 
 # ── 데이터 수집 ──────────────────────────────────────────────────────────────
 
-def fetch_samsung() -> pd.DataFrame:
-    print(f"삼성전자({SAMSUNG_TICKER}) 수집 중: {WARMUP_START} ~ {END_DATE} (지표 계산용 워밍업 포함)")
-    raw = yf.download(SAMSUNG_TICKER, start=WARMUP_START, end=END_DATE, auto_adjust=False, progress=False)
+def fetch_stock() -> pd.DataFrame:
+    print(f"한화솔루션({STOCK_TICKER}) 수집 중: {WARMUP_START} ~ {END_DATE} (지표 계산용 워밍업 포함)")
+    raw = yf.download(STOCK_TICKER, start=WARMUP_START, end=END_DATE, auto_adjust=False, progress=False)
 
     if raw.empty:
         raise RuntimeError("yfinance에서 데이터를 받지 못했습니다.")
@@ -163,7 +163,7 @@ def main() -> None:
     stock_path = data_dir / "stock_data.csv"
     macro_path = data_dir / "macro_data.csv"
 
-    stock_df = fetch_samsung()
+    stock_df = fetch_stock()
     macro_df = fetch_macro()
 
     stock_df.to_csv(stock_path, index=False, encoding="utf-8-sig")

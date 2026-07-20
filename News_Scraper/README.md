@@ -1,6 +1,6 @@
 # News Scraper
 
-뉴스 원천 데이터를 만들기 위한 보조 스크립트 모음이다. 메인 시뮬레이션은 이 폴더를 직접 호출하지 않고, 최종적으로 `data/samsung_news_raw.pkl` 또는 그에 준하는 원천 pkl을 `scripts/02_prepare_news.py`가 읽는다.
+뉴스 원천 데이터를 만들기 위한 보조 스크립트 모음이다. 메인 시뮬레이션은 이 폴더를 직접 호출하지 않고, 최종적으로 `data/hanwha_solutions_news_raw.pkl` 또는 그에 준하는 원천 pkl을 `scripts/02_prepare_news.py`가 읽는다.
 
 ## 주요 파일
 
@@ -44,7 +44,7 @@ Playwright 기반 스크립트를 쓰는 경우 브라우저 설치가 추가로
 
 ## 메인 파이프라인 연결
 
-수집 결과를 메인 프로젝트에서 쓰려면 최종 원천 뉴스를 `data/samsung_news_raw.pkl` 형식으로 맞춘 뒤 루트에서 아래를 실행한다.
+수집 결과를 메인 프로젝트에서 쓰려면 최종 원천 뉴스를 `data/hanwha_solutions_news_raw.pkl` 형식으로 맞춘 뒤 루트에서 아래를 실행한다.
 
 ```bash
 python scripts/02_prepare_news.py --seed 2

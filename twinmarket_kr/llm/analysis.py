@@ -89,8 +89,21 @@ async def interpret_news(
         persona_prompt=agent["persona_prompt"],
         news_context=json.dumps(news_context, ensure_ascii=False, indent=2),
     )
+    worker_tools = client.subagent_tools()
+    messages = [{"role": "user", "content": prompt}]
+    if worker_tools:
+        messages.insert(0, {
+            "role": "system",
+            "content": (
+                "When the supplied news contains independent items, delegate their extraction "
+                "or summarization to the available subagent as separate self-contained tasks. "
+                "Do not delegate the final investment interpretation. Incorporate the worker "
+                "findings, then return only the JSON requested by the user prompt."
+            ),
+        })
     response = await client.chat(
-        [{"role": "user", "content": prompt}],
+        messages,
+        tools=worker_tools,
         response_format={"type": "json_object"},
         temperature=0.2,
     )

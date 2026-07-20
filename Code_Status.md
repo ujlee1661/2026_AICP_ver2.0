@@ -4,7 +4,7 @@
 
 ## 현재 기준
 
-- 대상 종목은 삼성전자 `005930`이다.
+- 대상 종목은 한화솔루션 `009830`이다.
 - LLM 백엔드는 OpenRouter 호환 API를 사용한다.
 - 주요 상태 저장소는 `outputs/sim.db` SQLite DB이다.
 - 선발된 100명 에이전트는 `outputs/sys_100.db`에 저장된다.
@@ -21,7 +21,7 @@
 ## 뉴스
 
 - 런타임 뉴스 입력은 `outputs/processed_news.csv`와 `outputs/daily_news_selection.csv`이다.
-- `data/samsung_news_raw.pkl`은 전처리 입력이다.
+- `data/hanwha_solutions_news_raw.pkl`은 전처리 입력이다.
 - 일별 기본 선정 목표는 종목 5개, 섹터 3개, 경제 2개이다.
 - 시간대별 오전/오후 5:5 배분은 보장하지 않는다.
 - Depth 2 검색은 키워드 기반이며 `processed_news.csv`를 검색한다.

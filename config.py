@@ -21,7 +21,9 @@ SYS_1000_CSV = DATA_DIR / "sys_1000.csv"
 FIXED_SLOTS_CSV = DATA_DIR / "fixed_slots.csv"
 STOCK_DATA_CSV = DATA_DIR / "stock_data.csv"
 TRADING_DAYS_CSV = DATA_DIR / "trading_days.csv"
-SAMSUNG_NEWS_RAW_PKL = DATA_DIR / "samsung_news_raw.pkl"
+HANWHA_SOLUTIONS_NEWS_RAW_PKL = DATA_DIR / "hanwha_solutions_news_raw.pkl"
+# Backward-compatible alias for older scripts and notebooks.
+SAMSUNG_NEWS_RAW_PKL = HANWHA_SOLUTIONS_NEWS_RAW_PKL
 FAKE_NEWS_BEARISH_PKL = DATA_DIR / "fake_news_bearish_phase_review.pkl"
 FAKE_NEWS_BULLISH_PKL = DATA_DIR / "fake_news_bullish_phase_review.pkl"
 PROCESSED_NEWS_CSV = OUTPUT_DIR / "processed_news.csv"
@@ -35,7 +37,9 @@ DAILY_NEWS_SELECTION_INJECTION_BULLISH_CSV = OUTPUT_DIR / "daily_news_selection_
 SYS_100_DB = OUTPUT_DIR / "sys_100.db"
 SIM_DB = OUTPUT_DIR / "sim.db"
 
-STOCK_CODE = "005930"
+STOCK_CODE = "009830"
+STOCK_NAME = "한화솔루션"
+STOCK_YFINANCE_TICKER = "009830.KS"
 COUNTERSIDE_USER_ID = "COUNTERSIDE"
 COMMISSION_RATE = 0.0005
 CIRCUIT_BREAKER = 0.30
@@ -70,6 +74,9 @@ OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "")
 OPENROUTER_BASE_URL = os.getenv("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1")
 OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "openai/gpt-4o")
 OPENROUTER_EMBED_MODEL = os.getenv("OPENROUTER_EMBED_MODEL", "")
+OPENROUTER_SUBAGENT_ENABLED = os.getenv("OPENROUTER_SUBAGENT_ENABLED", "false").strip().lower() in {"1", "true", "yes"}
+OPENROUTER_SUBAGENT_MODEL = os.getenv("OPENROUTER_SUBAGENT_MODEL", OPENROUTER_MODEL)
+OPENROUTER_SUBAGENT_MAX_TOOL_CALLS = int(os.getenv("OPENROUTER_SUBAGENT_MAX_TOOL_CALLS", "25"))
 
 
 # ===== Community Settings =====

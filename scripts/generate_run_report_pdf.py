@@ -405,7 +405,7 @@ def main() -> None:
     story.append(para("TwinMarket Korea 시뮬레이션 실행 결과 보고서", styles["KTitle"]))
     story.append(
         para(
-            f"실행 ID: {meta['run_id']} / 대상 종목: 삼성전자(005930) / 기간: "
+            f"실행 ID: {meta['run_id']} / 대상 종목: 한화솔루션(009830) / 기간: "
             f"{daily_rows[0]['date']} ~ {daily_rows[-1]['date']} / "
             f"에이전트: {', '.join(agent_ids)}",
             styles["KBody"],

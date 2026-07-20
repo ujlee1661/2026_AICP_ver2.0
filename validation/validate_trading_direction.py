@@ -47,13 +47,13 @@ def register_font() -> str:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Compare simulated LLM net buy/sell direction with Samsung Electronics investor net trading data."
+        description="Compare simulated LLM net buy/sell direction with the target stock's investor net trading data."
     )
     parser.add_argument("--run-dir", type=Path, default=DEFAULT_RUN_DIR, help="Simulation log directory.")
     parser.add_argument("--actual-value", type=Path, default=VALIDATION_DIR / "data_trading_value.csv")
     parser.add_argument("--actual-volume", type=Path, default=VALIDATION_DIR / "data_trading_volume.csv")
     parser.add_argument("--output-dir", type=Path, default=None)
-    parser.add_argument("--stock-code", default="005930")
+    parser.add_argument("--stock-code", default="009830")
     parser.add_argument(
         "--start-date",
         type=parse_date,
@@ -783,7 +783,7 @@ def build_report(
         story.append(para("1. 검증 결과", styles["KHeading1"]))
         story.append(
             para(
-                "시뮬레이션 로그 날짜와 실제 삼성전자 투자자별 순거래 CSV 날짜가 겹치지 않습니다. "
+                "시뮬레이션 로그 날짜와 실제 대상 종목 투자자별 순거래 CSV 날짜가 겹치지 않습니다. "
                 "동일 기간으로 시뮬레이션을 다시 실행한 뒤 이 스크립트를 재실행해야 방향 일치율을 계산할 수 있습니다.",
                 styles["KBody"],
             )

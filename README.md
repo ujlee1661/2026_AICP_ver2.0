@@ -1,6 +1,6 @@
 # TwinMarket Korea
 
-삼성전자(`005930`)를 대상으로 LLM 기반 투자자 에이전트가 뉴스·시장 정보·포트폴리오·커뮤니티 정보를 바탕으로 매수 또는 매도 주문을 내는 시장 시뮬레이션입니다.
+한화솔루션(`009830`)을 대상으로 LLM 기반 투자자 에이전트가 뉴스·시장 정보·포트폴리오·커뮤니티 정보를 바탕으로 매수 또는 매도 주문을 내는 시장 시뮬레이션입니다.
 
 ```text
 시장/뉴스 데이터 준비 → 100명 페르소나 구성 → 초기 상태 생성
@@ -36,7 +36,12 @@ OPENROUTER_API_KEY=...
 OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
 OPENROUTER_MODEL=...
 OPENROUTER_COMMUNITY_MODEL=...
+OPENROUTER_SUBAGENT_ENABLED=true
+OPENROUTER_SUBAGENT_MODEL=...
+OPENROUTER_SUBAGENT_MAX_TOOL_CALLS=25
 ```
+
+`OPENROUTER_SUBAGENT_ENABLED=true`이면 뉴스 해석 단계가 OpenRouter의 `openrouter:subagent` 서버 도구를 사용할 수 있습니다. worker 모델은 독립적인 뉴스 추출·요약을 위임받고, 상위 모델이 최종 JSON을 작성합니다. `OPENROUTER_SUBAGENT_MAX_TOOL_CALLS=25`는 worker 내부의 도구 호출 단계 상한이며, 시뮬레이션 API 요청 병렬도는 `SIMULATION_CONCURRENCY`가 별도로 제어합니다.
 
 모델은 실험 중 임의로 바꾸지 않습니다. 자세한 기준은 `API_MODEL_USAGE_NOTICE.md`를 따릅니다.
 
@@ -60,7 +65,7 @@ LLM으로 초기 belief를 만들려면 마지막 전 단계에서 `--offline`�
 | --- | --- | --- |
 | 시장 데이터 | 외부 시세 | `data/stock_data.csv`, `data/macro_data.csv` |
 | 페르소나 | `data/sys_1000.csv` | `outputs/sys_100.db` |
-| 뉴스 전처리 | `data/samsung_news_raw.pkl` | `outputs/processed_news.csv`, `outputs/daily_news_selection.csv` |
+| 뉴스 전처리 | `data/hanwha_solutions_news_raw.pkl` | `outputs/processed_news.csv`, `outputs/daily_news_selection.csv` |
 | 시장 DB 적재·초기화 | 위 산출물 | `outputs/sim.db` |
 
 `02_init_memory.py`는 `sim.db`의 초기 포트폴리오 상태를 만듭니다. 같은 DB로 새 실험을 시작할 때에는 기존 런타임 상태에 유의해야 합니다.

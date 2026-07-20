@@ -38,6 +38,26 @@ class OpenRouterClient:
             raise RuntimeError("openai package is not installed. Run pip install -r requirements.txt.")
         self.client = AsyncOpenAI(api_key=self.api_key, base_url=self.base_url, timeout=timeout)
 
+    def subagent_tools(self) -> list[dict[str, Any]] | None:
+        """Return the optional OpenRouter server-side worker tool definition.
+
+        ``max_tool_calls`` limits nested tool steps performed by a worker; it
+        does not set this application's HTTP-request concurrency.
+        """
+        if not config.OPENROUTER_SUBAGENT_ENABLED:
+            return None
+        return [{
+            "type": "openrouter:subagent",
+            "parameters": {
+                "model": config.OPENROUTER_SUBAGENT_MODEL,
+                "max_tool_calls": config.OPENROUTER_SUBAGENT_MAX_TOOL_CALLS,
+                "instructions": (
+                    "Complete only the delegated, self-contained analysis task. "
+                    "Return concise factual findings in the requested format."
+                ),
+            },
+        }]
+
     async def chat(
         self,
         messages: list[dict[str, str]],
@@ -120,7 +140,7 @@ def _offline_response(messages: list[dict[str, str]]) -> str:
             {
                 "will_post": True,
                 "post_type": "impression",
-                "title": "오늘 삼성전자 흐름 메모",
+                "title": "오늘 한화솔루션 흐름 메모",
                 "content": "가격 흐름과 뉴스가 엇갈려 보입니다. 무리하지 않고 수량을 제한해 대응하겠습니다.",
             },
             ensure_ascii=False,
@@ -166,7 +186,7 @@ def _offline_response(messages: list[dict[str, str]]) -> str:
                 "dim_4": "Investor sentiment looks mixed rather than one-sided.",
                 "dim_5": "News flow supports caution and selective action.",
                 "dim_6": "I should avoid overconfidence and keep trades small.",
-                "belief_summary": "Samsung Electronics has mixed signals today. I will trade conservatively within constraints.",
+                "belief_summary": "Hanwha Solutions has mixed signals today. I will trade conservatively within constraints.",
                 "view_change": "Maintained a cautious view based on mixed information.",
             },
             ensure_ascii=False,

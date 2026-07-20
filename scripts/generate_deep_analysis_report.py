@@ -262,7 +262,7 @@ def write_cover_page(data: dict, pdf: PdfPages):
         (f"실험 ID: {data['run_id']}", 0.71, 12, "normal", "#2c3e50"),
         (f"분석 기간: {analysis_dates[0]} ~ {analysis_dates[-1]}  ({len(analysis_dates)}거래일)", 0.66, 11, "normal", "#2c3e50"),
         (f"에이전트: {len(agents)}명  ({depth_str})", 0.61, 11, "normal", "#2c3e50"),
-        (f"종목: 삼성전자 005930  |  정보 모드: {info_mode}  |  의사결정 공간: {decision_space}", 0.56, 11, "normal", "#2c3e50"),
+        (f"종목: 한화솔루션 009830  |  정보 모드: {info_mode}  |  의사결정 공간: {decision_space}", 0.56, 11, "normal", "#2c3e50"),
         (f"주가 변동: {first_price:,.0f}원 → {last_price:,.0f}원  ({total_return:+.1f}%)", 0.51, 11, "normal", "#c0392b" if total_return < 0 else "#1a6fa8"),
         ("", 0.44, 1, "normal", "white"),
         ("포함 분석 목록", 0.39, 13, "bold", "#1a6fa8"),
@@ -999,8 +999,8 @@ def main():
                     f"전체 에이전트 수익 비율: {n_profit}/{len(all_rets)}명 수익, {n_loss}명 손실.",
                     f"전체 평균 수익률: {np.mean(all_rets):.2f}%  |  중앙값: {np.median(all_rets):.2f}%",
                 ]),
-                ("삼성전자 주가 맥락", [
-                    "분석 기간 삼성전자(005930) 주가 흐름과 에이전트 포트폴리오 수익률을 비교한다.",
+                ("한화솔루션 주가 맥락", [
+                    "분석 기간 한화솔루션(009830) 주가 흐름과 에이전트 포트폴리오 수익률을 비교한다.",
                     "새 거래소 구조에서는 에이전트가 호가를 제출하지 않고 공시된 시가/종가를 수용한다.",
                     "따라서 성과 차이는 가격 맞히기보다 buy/sell 방향과 수량 선택, 과잉거래 여부에서 발생한다.",
                 ]),

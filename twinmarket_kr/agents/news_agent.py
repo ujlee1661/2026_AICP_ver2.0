@@ -13,14 +13,14 @@ from typing import Any
 import config
 
 
-STOCK_KEYWORDS = ("삼성전자", "005930", "갤럭시", "DS부문", "파운드리", "HBM", "메모리", "반도체")
-SECTOR_KEYWORDS = ("반도체", "HBM", "메모리", "파운드리", "AI 반도체", "2나노", "장비", "낸드", "DRAM")
+STOCK_KEYWORDS = ("한화솔루션", "009830", "한화큐셀", "큐셀", "태양광", "케미칼", "신재생", "폴리실리콘")
+SECTOR_KEYWORDS = ("태양광", "케미칼", "화학", "석유화학", "에너지", "폴리실리콘", "신재생", "배터리", "탄소")
 ECONOMY_KEYWORDS = ("금리", "환율", "수출", "물가", "경기", "정책", "원달러", "외국인", "코스피", "미국")
 CATEGORY_TARGETS = {"종목": 5, "섹터": 3, "경제": 2}
 DEFAULT_DEPTH2_FIELDS = (
-    {"field": "HBM", "keywords": ["HBM", "메모리", "고대역폭"]},
-    {"field": "파운드리", "keywords": ["파운드리", "2나노", "수주"]},
-    {"field": "반도체 업황", "keywords": ["반도체", "업황", "수출", "장비"]},
+    {"field": "태양광", "keywords": ["태양광", "큐셀", "신재생"]},
+    {"field": "케미칼", "keywords": ["케미칼", "화학", "석유화학"]},
+    {"field": "에너지 전환", "keywords": ["에너지", "폴리실리콘", "배터리", "탄소"]},
     {"field": "거시 수급", "keywords": ["금리", "환율", "외국인", "코스피"]},
 )
 BAD_SUMMARY_MARKERS = {"사진확대", "사진 확대"}
@@ -254,7 +254,7 @@ def _raw_records(raw: Any) -> list[dict[str, Any]]:
 
 
 def prepare_news(
-    raw_pkl_path: Path | str = config.SAMSUNG_NEWS_RAW_PKL,
+    raw_pkl_path: Path | str = config.HANWHA_SOLUTIONS_NEWS_RAW_PKL,
     processed_csv_path: Path | str = config.PROCESSED_NEWS_CSV,
     daily_csv_path: Path | str = config.DAILY_NEWS_SELECTION_CSV,
     *,

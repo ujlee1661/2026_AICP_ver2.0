@@ -56,7 +56,7 @@
 - `outputs/processed_news.csv`: 전체 정제 뉴스와 요약
 - `outputs/daily_news_selection.csv`: 날짜별 기본 노출 뉴스 목록
 
-`scripts/02_prepare_news.py`는 원천 `data/samsung_news_raw.pkl`을 읽어 두 CSV를 만든다. 기본 선정 목표는 종목 5개, 섹터 3개, 경제 2개이며 시간대별 5:5 배분은 보장하지 않는다.
+`scripts/02_prepare_news.py`는 원천 `data/hanwha_solutions_news_raw.pkl`을 읽어 두 CSV를 만든다. 기본 선정 목표는 종목 5개, 섹터 3개, 경제 2개이며 시간대별 5:5 배분은 보장하지 않는다.
 
 Depth별 동작:
 

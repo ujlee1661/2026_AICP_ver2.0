@@ -1,6 +1,6 @@
 # Trading Direction Validation
 
-삼성전자 실제 투자자별 순거래 데이터와 TwinMarket Korea 시뮬레이션의 일별 순매수/순매도 방향을 비교한다.
+한화솔루션 실제 투자자별 순거래 데이터와 TwinMarket Korea 시뮬레이션의 일별 순매수/순매도 방향을 비교한다.
 
 ## 입력
 
