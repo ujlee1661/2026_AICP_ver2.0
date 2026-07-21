@@ -1,0 +1,595 @@
+{
+  "run_id": "c00_commoff_fakeoff",
+  "run_dir": "/Users/leeyujeong/Downloads/MD_File/twinmarket_kr_project_samsung-baseline-0720/outputs/logs/paper_0721/c00_commoff_fakeoff",
+  "actual_value": "/Users/leeyujeong/Downloads/MD_File/twinmarket_kr_project_samsung-baseline-0720/validation/data_trading_value.csv",
+  "actual_volume": "/Users/leeyujeong/Downloads/MD_File/twinmarket_kr_project_samsung-baseline-0720/validation/data_trading_volume.csv",
+  "generated_at": "2026-07-21T17:25:15",
+  "information_mode": "pre_close_cutoff",
+  "limit_only_orders": null,
+  "validation_start_date": "2026-02-27",
+  "validation_end_date": "2026-05-04",
+  "skip_initial_days": 0,
+  "skipped_value_dates": [],
+  "skipped_volume_dates": [],
+  "value": {
+    "metric": "value",
+    "overlap_days": 45,
+    "primary_metrics": {
+      "direction_match_rate": 0.6,
+      "buy_recall": 0.5714,
+      "sell_recall": 0.6471,
+      "balanced_accuracy": 0.6092
+    },
+    "reference_metrics": {
+      "pearson_daily": 0.5031289728157168,
+      "pearson_cumulative": 0.07511111824817354,
+      "note": "누적 Pearson은 상승장 + 단일가 체결 구조상 구조적 역전이 발생할 수 있음"
+    },
+    "llm_vs_individuals": {
+      "days": 45,
+      "direction_match_rate": 0.6,
+      "nonzero_direction_match_rate": 0.6,
+      "buy_recall": 0.5714285714285714,
+      "sell_recall": 0.6470588235294118,
+      "sell_day_recall": 0.6470588235294118,
+      "balanced_accuracy": 0.6092436974789917,
+      "confusion_matrix": {
+        "actual_buy": {
+          "pred_buy": 16,
+          "pred_sell": 12,
+          "pred_flat": 0
+        },
+        "actual_sell": {
+          "pred_buy": 6,
+          "pred_sell": 11,
+          "pred_flat": 0
+        },
+        "actual_flat": {
+          "pred_buy": 0,
+          "pred_sell": 0,
+          "pred_flat": 0
+        }
+      },
+      "actual_direction_counts": {
+        "buy": 28,
+        "sell": 17,
+        "flat": 0
+      },
+      "predicted_direction_counts": {
+        "buy": 22,
+        "sell": 23,
+        "flat": 0
+      },
+      "pearson_correlation": 0.5031289728157168,
+      "cosine_similarity": 0.514826277724743,
+      "max_abs_normalized": {
+        "pearson_correlation": 0.5031289728157167,
+        "cosine_similarity": 0.514826277724743
+      },
+      "z_score_normalized": {
+        "pearson_correlation": 0.5031289728157167,
+        "cosine_similarity": 0.5031289728157167
+      },
+      "cumulative_max_abs_normalized": {
+        "pearson_correlation": 0.07511111824817354,
+        "cosine_similarity": 0.9596837069533924
+      }
+    },
+    "baselines_vs_individuals": {
+      "always_buy": {
+        "direction_match_rate": 0.6222222222222222,
+        "nonzero_direction_match_rate": 0.6222222222222222,
+        "buy_recall": 1.0,
+        "sell_recall": 0.0,
+        "sell_day_recall": 0.0,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "actual_buy": {
+            "pred_buy": 28,
+            "pred_sell": 0,
+            "pred_flat": 0
+          },
+          "actual_sell": {
+            "pred_buy": 17,
+            "pred_sell": 0,
+            "pred_flat": 0
+          },
+          "actual_flat": {
+            "pred_buy": 0,
+            "pred_sell": 0,
+            "pred_flat": 0
+          }
+        },
+        "actual_direction_counts": {
+          "buy": 28,
+          "sell": 17,
+          "flat": 0
+        },
+        "predicted_direction_counts": {
+          "buy": 45,
+          "sell": 0,
+          "flat": 0
+        }
+      },
+      "always_sell": {
+        "direction_match_rate": 0.37777777777777777,
+        "nonzero_direction_match_rate": 0.37777777777777777,
+        "buy_recall": 0.0,
+        "sell_recall": 1.0,
+        "sell_day_recall": 1.0,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "actual_buy": {
+            "pred_buy": 0,
+            "pred_sell": 28,
+            "pred_flat": 0
+          },
+          "actual_sell": {
+            "pred_buy": 0,
+            "pred_sell": 17,
+            "pred_flat": 0
+          },
+          "actual_flat": {
+            "pred_buy": 0,
+            "pred_sell": 0,
+            "pred_flat": 0
+          }
+        },
+        "actual_direction_counts": {
+          "buy": 28,
+          "sell": 17,
+          "flat": 0
+        },
+        "predicted_direction_counts": {
+          "buy": 0,
+          "sell": 45,
+          "flat": 0
+        }
+      },
+      "random_50_50": {
+        "direction_match_rate": 0.4888888888888889,
+        "nonzero_direction_match_rate": 0.4888888888888889,
+        "buy_recall": 0.4642857142857143,
+        "sell_recall": 0.5294117647058824,
+        "sell_day_recall": 0.5294117647058824,
+        "balanced_accuracy": 0.49684873949579833,
+        "confusion_matrix": {
+          "actual_buy": {
+            "pred_buy": 13,
+            "pred_sell": 15,
+            "pred_flat": 0
+          },
+          "actual_sell": {
+            "pred_buy": 8,
+            "pred_sell": 9,
+            "pred_flat": 0
+          },
+          "actual_flat": {
+            "pred_buy": 0,
+            "pred_sell": 0,
+            "pred_flat": 0
+          }
+        },
+        "actual_direction_counts": {
+          "buy": 28,
+          "sell": 17,
+          "flat": 0
+        },
+        "predicted_direction_counts": {
+          "buy": 21,
+          "sell": 24,
+          "flat": 0
+        }
+      },
+      "actual_ratio_random": {
+        "direction_match_rate": 0.6666666666666666,
+        "nonzero_direction_match_rate": 0.6666666666666666,
+        "buy_recall": 0.7142857142857143,
+        "sell_recall": 0.5882352941176471,
+        "sell_day_recall": 0.5882352941176471,
+        "balanced_accuracy": 0.6512605042016807,
+        "confusion_matrix": {
+          "actual_buy": {
+            "pred_buy": 20,
+            "pred_sell": 8,
+            "pred_flat": 0
+          },
+          "actual_sell": {
+            "pred_buy": 7,
+            "pred_sell": 10,
+            "pred_flat": 0
+          },
+          "actual_flat": {
+            "pred_buy": 0,
+            "pred_sell": 0,
+            "pred_flat": 0
+          }
+        },
+        "actual_direction_counts": {
+          "buy": 28,
+          "sell": 17,
+          "flat": 0
+        },
+        "predicted_direction_counts": {
+          "buy": 27,
+          "sell": 18,
+          "flat": 0
+        }
+      },
+      "previous_day_individual_direction": {
+        "direction_match_rate": 0.4666666666666667,
+        "nonzero_direction_match_rate": 0.4772727272727273,
+        "buy_recall": 0.5714285714285714,
+        "sell_recall": 0.29411764705882354,
+        "sell_day_recall": 0.29411764705882354,
+        "balanced_accuracy": 0.4327731092436975,
+        "confusion_matrix": {
+          "actual_buy": {
+            "pred_buy": 16,
+            "pred_sell": 11,
+            "pred_flat": 1
+          },
+          "actual_sell": {
+            "pred_buy": 12,
+            "pred_sell": 5,
+            "pred_flat": 0
+          },
+          "actual_flat": {
+            "pred_buy": 0,
+            "pred_sell": 0,
+            "pred_flat": 0
+          }
+        },
+        "actual_direction_counts": {
+          "buy": 28,
+          "sell": 17,
+          "flat": 0
+        },
+        "predicted_direction_counts": {
+          "buy": 28,
+          "sell": 16,
+          "flat": 1
+        }
+      },
+      "previous_day_market_return_direction": {
+        "direction_match_rate": 0.5555555555555556,
+        "nonzero_direction_match_rate": 0.5813953488372093,
+        "buy_recall": 0.5,
+        "sell_recall": 0.6470588235294118,
+        "sell_day_recall": 0.6470588235294118,
+        "balanced_accuracy": 0.5735294117647058,
+        "confusion_matrix": {
+          "actual_buy": {
+            "pred_buy": 14,
+            "pred_sell": 12,
+            "pred_flat": 2
+          },
+          "actual_sell": {
+            "pred_buy": 6,
+            "pred_sell": 11,
+            "pred_flat": 0
+          },
+          "actual_flat": {
+            "pred_buy": 0,
+            "pred_sell": 0,
+            "pred_flat": 0
+          }
+        },
+        "actual_direction_counts": {
+          "buy": 28,
+          "sell": 17,
+          "flat": 0
+        },
+        "predicted_direction_counts": {
+          "buy": 20,
+          "sell": 23,
+          "flat": 2
+        }
+      }
+    }
+  },
+  "volume": {
+    "metric": "volume",
+    "overlap_days": 45,
+    "primary_metrics": {
+      "direction_match_rate": 0.6,
+      "buy_recall": 0.5714,
+      "sell_recall": 0.6471,
+      "balanced_accuracy": 0.6092
+    },
+    "reference_metrics": {
+      "pearson_daily": 0.4372895437657105,
+      "pearson_cumulative": 0.005661004214550451,
+      "note": "누적 Pearson은 상승장 + 단일가 체결 구조상 구조적 역전이 발생할 수 있음"
+    },
+    "llm_vs_individuals": {
+      "days": 45,
+      "direction_match_rate": 0.6,
+      "nonzero_direction_match_rate": 0.6,
+      "buy_recall": 0.5714285714285714,
+      "sell_recall": 0.6470588235294118,
+      "sell_day_recall": 0.6470588235294118,
+      "balanced_accuracy": 0.6092436974789917,
+      "confusion_matrix": {
+        "actual_buy": {
+          "pred_buy": 16,
+          "pred_sell": 12,
+          "pred_flat": 0
+        },
+        "actual_sell": {
+          "pred_buy": 6,
+          "pred_sell": 11,
+          "pred_flat": 0
+        },
+        "actual_flat": {
+          "pred_buy": 0,
+          "pred_sell": 0,
+          "pred_flat": 0
+        }
+      },
+      "actual_direction_counts": {
+        "buy": 28,
+        "sell": 17,
+        "flat": 0
+      },
+      "predicted_direction_counts": {
+        "buy": 22,
+        "sell": 23,
+        "flat": 0
+      },
+      "pearson_correlation": 0.4372895437657105,
+      "cosine_similarity": 0.45220831403952627,
+      "max_abs_normalized": {
+        "pearson_correlation": 0.43728954376571055,
+        "cosine_similarity": 0.4522083140395262
+      },
+      "z_score_normalized": {
+        "pearson_correlation": 0.43728954376571044,
+        "cosine_similarity": 0.43728954376571044
+      },
+      "cumulative_max_abs_normalized": {
+        "pearson_correlation": 0.005661004214550451,
+        "cosine_similarity": 0.9549090376433319
+      }
+    },
+    "baselines_vs_individuals": {
+      "always_buy": {
+        "direction_match_rate": 0.6222222222222222,
+        "nonzero_direction_match_rate": 0.6222222222222222,
+        "buy_recall": 1.0,
+        "sell_recall": 0.0,
+        "sell_day_recall": 0.0,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "actual_buy": {
+            "pred_buy": 28,
+            "pred_sell": 0,
+            "pred_flat": 0
+          },
+          "actual_sell": {
+            "pred_buy": 17,
+            "pred_sell": 0,
+            "pred_flat": 0
+          },
+          "actual_flat": {
+            "pred_buy": 0,
+            "pred_sell": 0,
+            "pred_flat": 0
+          }
+        },
+        "actual_direction_counts": {
+          "buy": 28,
+          "sell": 17,
+          "flat": 0
+        },
+        "predicted_direction_counts": {
+          "buy": 45,
+          "sell": 0,
+          "flat": 0
+        }
+      },
+      "always_sell": {
+        "direction_match_rate": 0.37777777777777777,
+        "nonzero_direction_match_rate": 0.37777777777777777,
+        "buy_recall": 0.0,
+        "sell_recall": 1.0,
+        "sell_day_recall": 1.0,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "actual_buy": {
+            "pred_buy": 0,
+            "pred_sell": 28,
+            "pred_flat": 0
+          },
+          "actual_sell": {
+            "pred_buy": 0,
+            "pred_sell": 17,
+            "pred_flat": 0
+          },
+          "actual_flat": {
+            "pred_buy": 0,
+            "pred_sell": 0,
+            "pred_flat": 0
+          }
+        },
+        "actual_direction_counts": {
+          "buy": 28,
+          "sell": 17,
+          "flat": 0
+        },
+        "predicted_direction_counts": {
+          "buy": 0,
+          "sell": 45,
+          "flat": 0
+        }
+      },
+      "random_50_50": {
+        "direction_match_rate": 0.4888888888888889,
+        "nonzero_direction_match_rate": 0.4888888888888889,
+        "buy_recall": 0.4642857142857143,
+        "sell_recall": 0.5294117647058824,
+        "sell_day_recall": 0.5294117647058824,
+        "balanced_accuracy": 0.49684873949579833,
+        "confusion_matrix": {
+          "actual_buy": {
+            "pred_buy": 13,
+            "pred_sell": 15,
+            "pred_flat": 0
+          },
+          "actual_sell": {
+            "pred_buy": 8,
+            "pred_sell": 9,
+            "pred_flat": 0
+          },
+          "actual_flat": {
+            "pred_buy": 0,
+            "pred_sell": 0,
+            "pred_flat": 0
+          }
+        },
+        "actual_direction_counts": {
+          "buy": 28,
+          "sell": 17,
+          "flat": 0
+        },
+        "predicted_direction_counts": {
+          "buy": 21,
+          "sell": 24,
+          "flat": 0
+        }
+      },
+      "actual_ratio_random": {
+        "direction_match_rate": 0.6666666666666666,
+        "nonzero_direction_match_rate": 0.6666666666666666,
+        "buy_recall": 0.7142857142857143,
+        "sell_recall": 0.5882352941176471,
+        "sell_day_recall": 0.5882352941176471,
+        "balanced_accuracy": 0.6512605042016807,
+        "confusion_matrix": {
+          "actual_buy": {
+            "pred_buy": 20,
+            "pred_sell": 8,
+            "pred_flat": 0
+          },
+          "actual_sell": {
+            "pred_buy": 7,
+            "pred_sell": 10,
+            "pred_flat": 0
+          },
+          "actual_flat": {
+            "pred_buy": 0,
+            "pred_sell": 0,
+            "pred_flat": 0
+          }
+        },
+        "actual_direction_counts": {
+          "buy": 28,
+          "sell": 17,
+          "flat": 0
+        },
+        "predicted_direction_counts": {
+          "buy": 27,
+          "sell": 18,
+          "flat": 0
+        }
+      },
+      "previous_day_individual_direction": {
+        "direction_match_rate": 0.4666666666666667,
+        "nonzero_direction_match_rate": 0.4772727272727273,
+        "buy_recall": 0.5714285714285714,
+        "sell_recall": 0.29411764705882354,
+        "sell_day_recall": 0.29411764705882354,
+        "balanced_accuracy": 0.4327731092436975,
+        "confusion_matrix": {
+          "actual_buy": {
+            "pred_buy": 16,
+            "pred_sell": 11,
+            "pred_flat": 1
+          },
+          "actual_sell": {
+            "pred_buy": 12,
+            "pred_sell": 5,
+            "pred_flat": 0
+          },
+          "actual_flat": {
+            "pred_buy": 0,
+            "pred_sell": 0,
+            "pred_flat": 0
+          }
+        },
+        "actual_direction_counts": {
+          "buy": 28,
+          "sell": 17,
+          "flat": 0
+        },
+        "predicted_direction_counts": {
+          "buy": 28,
+          "sell": 16,
+          "flat": 1
+        }
+      },
+      "previous_day_market_return_direction": {
+        "direction_match_rate": 0.5555555555555556,
+        "nonzero_direction_match_rate": 0.5813953488372093,
+        "buy_recall": 0.5,
+        "sell_recall": 0.6470588235294118,
+        "sell_day_recall": 0.6470588235294118,
+        "balanced_accuracy": 0.5735294117647058,
+        "confusion_matrix": {
+          "actual_buy": {
+            "pred_buy": 14,
+            "pred_sell": 12,
+            "pred_flat": 2
+          },
+          "actual_sell": {
+            "pred_buy": 6,
+            "pred_sell": 11,
+            "pred_flat": 0
+          },
+          "actual_flat": {
+            "pred_buy": 0,
+            "pred_sell": 0,
+            "pred_flat": 0
+          }
+        },
+        "actual_direction_counts": {
+          "buy": 28,
+          "sell": 17,
+          "flat": 0
+        },
+        "predicted_direction_counts": {
+          "buy": 20,
+          "sell": 23,
+          "flat": 2
+        }
+      }
+    }
+  },
+  "primary_metrics": {
+    "value": {
+      "direction_match_rate": 0.6,
+      "buy_recall": 0.5714,
+      "sell_recall": 0.6471,
+      "balanced_accuracy": 0.6092
+    },
+    "volume": {
+      "direction_match_rate": 0.6,
+      "buy_recall": 0.5714,
+      "sell_recall": 0.6471,
+      "balanced_accuracy": 0.6092
+    }
+  },
+  "reference_metrics": {
+    "value": {
+      "pearson_daily": 0.5031289728157168,
+      "pearson_cumulative": 0.07511111824817354,
+      "note": "누적 Pearson은 상승장 + 단일가 체결 구조상 구조적 역전이 발생할 수 있음"
+    },
+    "volume": {
+      "pearson_daily": 0.4372895437657105,
+      "pearson_cumulative": 0.005661004214550451,
+      "note": "누적 Pearson은 상승장 + 단일가 체결 구조상 구조적 역전이 발생할 수 있음"
+    },
+    "note": "누적 Pearson은 상승장 + 단일가 체결 구조상 구조적 역전이 발생할 수 있음"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "run_id": "c00_commoff_fakeoff",
+  "status": "complete_through_scope",
+  "scope_status": "truncated_posthoc",
+  "start_date": "2026-02-27",
+  "end_date": "2026-05-04",
+  "configured_end_date": "2026-06-01",
+  "date_count": 45,
+  "agent_count": 30,
+  "completed_phases": 135,
+  "integrity_status": "pass_for_2026-02-27_to_2026-05-04",
+  "log_dir": "outputs/logs/paper_0721/c00_commoff_fakeoff",
+  "run_signature": "c7ba5d48b899593e0c8cc78264dc58a87438cde79e91de0f2823ff4209026624",
+  "note": "Post-hoc scope completion. The run was intentionally stopped after the 2026-05-04 community phase; dates after 2026-05-04 are not included."
+}

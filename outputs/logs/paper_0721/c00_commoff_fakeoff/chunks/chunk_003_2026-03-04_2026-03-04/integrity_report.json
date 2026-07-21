@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "run_dir": "outputs/logs/paper_0721/c00_commoff_fakeoff/chunks/chunk_003_2026-03-04_2026-03-04",
+  "date_count": 1,
+  "agent_count": 30,
+  "turn_offset": 4,
+  "expected_agent_turns": 60,
+  "scheduled_fake_dates": [],
+  "community_agent_count": 20,
+  "visible_news_counts": {
+    "2026-03-04:am": [
+      10
+    ],
+    "2026-03-04:pm": [
+      10
+    ]
+  },
+  "before_state_sha256": "2eacc770f9344a4cbe13138fdac1cbcf12c402cabd00a80bc9a748e6ae616437",
+  "after_state_sha256": "60a7f755502c8c98b2dd09764914cd1313586512d43c3c2b355599156c62f8aa"
+}

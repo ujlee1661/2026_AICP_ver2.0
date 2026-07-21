@@ -1,0 +1,20 @@
+{
+  "status": "paused",
+  "failed_chunk": 43,
+  "failed_phase": "2026-04-29:pm",
+  "restart_command": "rerun the identical command to resume",
+  "error_type": "ParallelTaskError",
+  "error": "2 agent turn(s) failed after all parallel tasks settled: RuntimeError: OpenRouter chat failed after 6 attempts: Expecting value: line 187 column 1 (char 1023); RuntimeError: OpenRouter chat failed after 6 attempts: Expecting value: line 171 column 1 (char 935)",
+  "auto_restart_allowed": false,
+  "failure_class": "unknown_or_local_error",
+  "exception_chain": [
+    "ParallelTaskError",
+    "RuntimeError",
+    "JSONDecodeError",
+    "StopIteration",
+    "RuntimeError",
+    "JSONDecodeError",
+    "StopIteration"
+  ],
+  "matched_markers": []
+}

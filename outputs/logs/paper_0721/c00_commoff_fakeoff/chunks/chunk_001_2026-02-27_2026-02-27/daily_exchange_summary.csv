@@ -1,0 +1,3 @@
+﻿run_id,date,turn,subturn,stock_code,submitted_orders,announced_price,close_price,volume,fill_count
+chunk_001_2026-02-27_2026-02-27,2026-02-27,1,am,005930,30,210000.0,216500.0,6900,30
+chunk_001_2026-02-27_2026-02-27,2026-02-27,2,pm,005930,30,216500.0,216500.0,2991,30

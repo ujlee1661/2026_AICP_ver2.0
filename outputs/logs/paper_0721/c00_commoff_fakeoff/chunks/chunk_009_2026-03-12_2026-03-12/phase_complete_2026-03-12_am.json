@@ -1,0 +1,15 @@
+{
+  "run_id": "chunk_009_2026-03-12_2026-03-12",
+  "agent_count": 30,
+  "date_count": 1,
+  "information_mode": "pre_close_cutoff",
+  "decision_space": "buy_sell_only",
+  "turn_offset": 16,
+  "day_offset": 8,
+  "global_turn_start": 17,
+  "global_turn_end": 18,
+  "phases": [
+    "am"
+  ],
+  "log_dir": "outputs/logs/paper_0721/c00_commoff_fakeoff/chunks/chunk_009_2026-03-12_2026-03-12"
+}

@@ -1,0 +1,769 @@
+{
+  "status": "pass",
+  "processed_rows": 19542,
+  "daily_rows": 6900,
+  "experiment_slot_count": 126,
+  "fake_stimulus_count": 0,
+  "fake_experiment_slots": 0,
+  "short_real_news_slots": [
+    "2026-03-23:pm"
+  ],
+  "slot_counts": [
+    {
+      "date": "2026-02-27",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-02-27",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-03",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-03",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-04",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-04",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-05",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-05",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-06",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-06",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-09",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-09",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-10",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-10",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-11",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-11",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-12",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-12",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-13",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-13",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-16",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-16",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-17",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-17",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-18",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-18",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-19",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-19",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-20",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-20",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-23",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-23",
+      "subturn": "pm",
+      "real_count": 9,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-24",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-24",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-25",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-25",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-26",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-26",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-27",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-27",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-30",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-30",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-31",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-03-31",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-01",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-01",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-02",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-02",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-03",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-03",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-06",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-06",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-07",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-07",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-08",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-08",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-09",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-09",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-10",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-10",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-13",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-13",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-14",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-14",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-15",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-15",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-16",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-16",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-17",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-17",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-20",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-20",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-21",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-21",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-22",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-22",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-23",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-23",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-24",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-24",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-27",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-27",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-28",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-28",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-29",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-29",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-30",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-04-30",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-04",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-04",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-06",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-06",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-07",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-07",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-08",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-08",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-11",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-11",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-12",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-12",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-13",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-13",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-14",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-14",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-15",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-15",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-18",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-18",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-19",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-19",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-20",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-20",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-21",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-21",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-22",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-22",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-26",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-26",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-27",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-27",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-28",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-28",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-29",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-05-29",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-06-01",
+      "subturn": "am",
+      "real_count": 10,
+      "fake_count": 0
+    },
+    {
+      "date": "2026-06-01",
+      "subturn": "pm",
+      "real_count": 10,
+      "fake_count": 0
+    }
+  ]
+}

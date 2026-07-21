@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "scope_status": "truncated_posthoc",
+  "start_date": "2026-02-27",
+  "end_date": "2026-05-04",
+  "date_count": 45,
+  "agent_count": 30,
+  "expected_agent_turns": 2700,
+  "observed_agent_turns": 2700,
+  "observed_portfolio_updates": 2700,
+  "observed_exchange_rows": 90,
+  "observed_order_rows": 2700,
+  "observed_fill_rows": 2700,
+  "fake_news_mode": "off",
+  "community_mode": "off",
+  "community_rows": 0,
+  "visible_news_counts": {"min": 9, "max": 10},
+  "note": "Validated only through the intentionally selected 2026-05-04 cutoff. The launcher configuration still contains 2026-06-01 as its original end date."
+}

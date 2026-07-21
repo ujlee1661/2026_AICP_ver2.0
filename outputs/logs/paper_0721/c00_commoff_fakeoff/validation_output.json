@@ -1,0 +1,40 @@
+{
+  "run_id": "c00_commoff_fakeoff",
+  "status": "pass_for_scope",
+  "scope": {
+    "start_date": "2026-02-27",
+    "end_date": "2026-05-04",
+    "date_count": 45,
+    "agent_count": 30,
+    "agent_turns_expected": 2700,
+    "agent_turns_observed": 2700,
+    "portfolio_updates_observed": 2700,
+    "exchange_rows_observed": 90,
+    "orders_observed": 2700,
+    "fills_observed": 2700,
+    "fake_news_mode": "off",
+    "community_mode": "off"
+  },
+  "log_bundle_validation": {
+    "status": "pass",
+    "visible_news_count_range": [9, 10],
+    "duplicate_turn_keys": 0,
+    "duplicate_portfolio_keys": 0,
+    "duplicate_exchange_keys": 0,
+    "full_fill_invariant": "pass",
+    "agent_errors": 0
+  },
+  "llm_validation_audit": {
+    "audit_file": "llm_validation_errors.jsonl",
+    "retry_events": 1053,
+    "retry_by_label": {
+      "belief_update": 601,
+      "trading_decision": 292,
+      "news_interpretation": 130,
+      "depth2_post_search": 17,
+      "market_analysis": 13
+    },
+    "note": "These are provider/model response-schema retry events recorded during the run; they did not break the final log-bundle integrity check."
+  },
+  "posthoc_note": "This validation output is limited to the intentionally stopped 2026-05-04 cutoff; the original launcher configuration ended at 2026-06-01."
+}
